@@ -12,7 +12,9 @@ One-line roast of overhyped AI agents: Our agent demanded full autonomy, so now 
 python3 main.py
 ```
 
-Writes the roast to `/output/entry.txt`.
+Writes the roast to `/output/entry.txt` after checking it fits the 160-character cap.
+
+Verified locally: run with `/output` redirected to a temp dir, the output is a single 129-character line.
 
 ---
 
